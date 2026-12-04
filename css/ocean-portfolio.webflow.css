@@ -596,6 +596,7 @@ img {
   padding-bottom: 10vh;
   display: flex;
   position: relative;
+  margin: auto;
 }
 
 .text-width-box {
